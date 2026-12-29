@@ -1,8 +1,6 @@
-# ------------ blizzard ------------
+# ------------ blizzard
 DOMAIN-SUFFIX,braze.com
 DOMAIN-SUFFIX,bc.googleusercontent.com
-DOMAIN-SUFFIX,app-41283.com
-DOMAIN-SUFFIX,akamaized.net
 #AND,((DOMAIN-SUFFIX,bc.googleusercontent.com),(DEST-PORT,7500-7999))
 #DOMAIN-SUFFIX,qos.skugry.dev
 #DOMAIN-SUFFIX,app-analytics-services.com
@@ -12,3 +10,6 @@ DOMAIN-SUFFIX,akamaized.net
 #DOMAIN-SUFFIX,blz-contentstack.com
 #DOMAIN-SUFFIX,appsflyersdk.com
 #DOMAIN-SUFFIX,backtrace.io
+# ------------ Nintendo
+DOMAIN-SUFFIX,app-41283.com
+DOMAIN-SUFFIX,akamaized.net
